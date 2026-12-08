@@ -14,13 +14,14 @@ export default function LandingPage({ onNavigateToLogin }) {
             <Flame size={18} color="white" />
           </div>
           
-          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', overflow: 'hidden' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px', overflow: 'hidden' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
             <span style={{ 
               fontSize: 'clamp(15px, 4vw, 20px)', /* Scales down slightly on very small phones */
               fontWeight: '800', 
               whiteSpace: 'nowrap' 
             }}>
-              AutoPitch AI
+              Firstline
             </span>
             <span style={{ 
               fontSize: '10px', 
@@ -33,6 +34,10 @@ export default function LandingPage({ onNavigateToLogin }) {
               flexShrink: 0
             }}>
               BETA
+            </span>
+            </div>
+            <span style={{ fontSize: '10px', color: '#64748b', whiteSpace: 'nowrap' }}>
+              Personalized outreach, made meaningful.
             </span>
           </div>
         </div>
@@ -64,7 +69,7 @@ export default function LandingPage({ onNavigateToLogin }) {
           <span className="text-gradient">Without scaling your team.</span>
         </h1>
         <p className="hero-subtitle animate-slide-up delay-3">
-          ColdReach AI acts as your autonomous SDR. By scraping websites and LinkedIn profiles in real-time, our engine drafts hyper-personalized emails 100x faster—slashing your customer acquisition costs.
+          Firstline acts as your autonomous SDR. By scraping websites and LinkedIn profiles in real-time, our engine drafts hyper-personalized emails 100x faster—slashing your customer acquisition costs.
         </p>
         <div className="hero-actions animate-slide-up delay-4">
           <button className="primary-btn" onClick={onNavigateToLogin}>
@@ -76,7 +81,7 @@ export default function LandingPage({ onNavigateToLogin }) {
       {/* VALUE PROPOSITION GRID */}
       <section className="features-section">
         <div className="section-header animate-slide-up">
-          <h2>Why ColdReach AI drives better results</h2>
+          <h2>Why Firstline drives better results</h2>
           <p>Stop sending generic spam. Start starting conversations.</p>
         </div>
         
@@ -127,7 +132,7 @@ export default function LandingPage({ onNavigateToLogin }) {
       </section>
 
       <footer className="landing-footer">
-        <p>© 2026 ColdReach AI. Engineered for modern sales teams.</p>
+        <p>© 2026 Firstline. Personalized outreach, made meaningful.</p>
       </footer>
     </div>
   );
