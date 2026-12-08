@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import { Eye, EyeOff, ArrowRight, ArrowLeft, Flame, UserPlus, AlertTriangle, Loader2 } from 'lucide-react';
+import { Eye, EyeOff, ArrowRight, ArrowLeft, UserPlus, AlertTriangle, Loader2 } from 'lucide-react';
 
 export default function AuthPage({ onLoginSuccess, onBack }) {
   // Toggle between Login and Signup modes
@@ -108,7 +108,7 @@ export default function AuthPage({ onLoginSuccess, onBack }) {
           {/* LOGO ELEMENT */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '24px' }}>
             <div className="logo-icon-wrapper">
-              <Flame size={24} color="white" />
+              <img src="/logo.jpg" alt="Firstline logo" style={{ width: '100%', height: '100%', borderRadius: '10px', objectFit: 'cover' }} />
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
               <span style={{ fontSize: '20px', fontWeight: '700', color: '#0f172a' }}>Firstline</span>
