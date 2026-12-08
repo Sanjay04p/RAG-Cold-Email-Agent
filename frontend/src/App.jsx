@@ -140,7 +140,7 @@ function App() {
         <div className="sidebar-header">
   {/* Flex wrapper to keep the title and badge perfectly aligned on the same line */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <h2 style={{ color: 'var(--primary)', margin: '0' }}>AutoPitch AI</h2>
+            <h2 style={{ color: 'var(--primary)', margin: '0' }}>Firstline</h2>
             <span style={{ 
               fontSize: '11px', 
               backgroundColor: '#ffedd5', 
@@ -155,7 +155,7 @@ function App() {
           </div>
           
           <p style={{ color: 'var(--text-muted)', margin: '4px 0 0 0', fontSize: '12px' }}>
-            SDR Agent Workspace
+            Personalized outreach, made meaningful.
           </p>
         </div>
 
@@ -218,7 +218,7 @@ function App() {
               fontSize: '18px', 
               color: 'var(--primary)' 
             }}>
-              AutoPitch AI 
+              Firstline 
               <span style={{ 
                 fontSize: '11px', 
                 backgroundColor: '#ffedd5', 
@@ -230,6 +230,9 @@ function App() {
               }}>
                 BETA
               </span>
+            </div>
+            <div style={{ fontSize: '10px', color: '#64748b', marginTop: '2px' }}>
+              Personalized outreach, made meaningful.
             </div>
         <a 
           href="https://sanjayp.dev" 
