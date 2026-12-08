@@ -140,6 +140,7 @@ function App() {
         <div className="sidebar-header">
   {/* Flex wrapper to keep the title and badge perfectly aligned on the same line */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <img src="/logo.jpg" alt="Firstline logo" style={{ width: '34px', height: '34px', borderRadius: '8px', objectFit: 'cover' }} />
             <h2 style={{ color: 'var(--primary)', margin: '0' }}>Firstline</h2>
             <span style={{ 
               fontSize: '11px', 
@@ -218,6 +219,7 @@ function App() {
               fontSize: '18px', 
               color: 'var(--primary)' 
             }}>
+              <img src="/logo.jpg" alt="Firstline logo" style={{ width: '28px', height: '28px', borderRadius: '7px', objectFit: 'cover' }} />
               Firstline 
               <span style={{ 
                 fontSize: '11px', 
