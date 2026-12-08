@@ -28,7 +28,7 @@ export default function AuthPage({ onLoginSuccess, onBack }) {
       }, 4000);
       
       timeout2 = setTimeout(() => {
-        setLoadingText("Warming up the AutoPitch AI engine...");
+        setLoadingText("Warming up the Firstline engine...");
       }, 20000);
       
       timeout3 = setTimeout(() => {
@@ -111,13 +111,16 @@ export default function AuthPage({ onLoginSuccess, onBack }) {
               <Flame size={24} color="white" />
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontSize: '20px', fontWeight: '700', color: '#0f172a' }}>AutoPitch AI</span>
+              <span style={{ fontSize: '20px', fontWeight: '700', color: '#0f172a' }}>Firstline</span>
               {/* NEW BETA TAG */}
               <span style={{ fontSize: '11px', backgroundColor: '#ffedd5', color: '#c2410c', padding: '2px 8px', borderRadius: '12px', fontWeight: '700', letterSpacing: '0.5px' }}>
                 BETA
               </span>
             </div>
           </div>
+          <p style={{ fontSize: '12px', color: '#64748b', margin: '-16px 0 24px 36px' }}>
+            Personalized outreach, made meaningful.
+          </p>
 
           {/* CONDITIONAL RENDERING STARTS HERE */}
           {isWakingServer ? (
@@ -127,7 +130,7 @@ export default function AuthPage({ onLoginSuccess, onBack }) {
               </div>
               
               <h3 style={{ fontSize: '18px', fontWeight: '600', color: '#0f172a', marginBottom: '8px' }}>
-                Connecting to AutoPitch Engine
+                Connecting to Firstline
               </h3>
               
               <p style={{ fontSize: '14px', color: '#64748b', minHeight: '42px', transition: 'all 0.3s' }}>
