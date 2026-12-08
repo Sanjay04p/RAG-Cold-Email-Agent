@@ -1,4 +1,4 @@
-import { Rocket, Target, Zap, Bot, ArrowRight, CheckCircle2, Flame } from 'lucide-react';
+import { Rocket, Target, Zap, Bot, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 export default function LandingPage({ onNavigateToLogin }) {
   return (
@@ -11,7 +11,7 @@ export default function LandingPage({ onNavigateToLogin }) {
         {/* LEFT SIDE: Logo & Title */}
         <div className="landing-logo" style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 1, minWidth: 0 }}>
           <div className="logo-icon-wrapper" style={{ width: '32px', height: '32px', borderRadius: '8px', flexShrink: 0 }}>
-            <Flame size={18} color="white" />
+            <img src="/logo.jpg" alt="Firstline logo" style={{ width: '100%', height: '100%', borderRadius: '8px', objectFit: 'cover' }} />
           </div>
           
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px', overflow: 'hidden' }}>
